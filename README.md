@@ -11,4 +11,4 @@
 - **Java Portfolio:** Organizing my academic logic and data structure projects.
 
 ### ⚙️ Tech Stack:
-Python, Java, C++, Git, VS Code.
+Python, Java, React, Git, VS Code.
