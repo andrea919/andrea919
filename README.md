@@ -1,6 +1,6 @@
 # Hi, I'm Andrea ⚽💻
 
-- 🎓 **Junior @ Monmouth University** (CS Major, Cybersecurity Minor)
+- 🎓 **Senior @ Monmouth University** (CS Major)
 - 📈 **GPA:** 3.98/4.0 | Dean's List
 - ⚽ **Student-Athlete:** Combining discipline with coding.
 - 🗣️ **Trilingual:** Fluent in English, Italian, and Spanish.
